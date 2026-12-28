@@ -26,16 +26,5 @@ for name, rgb in [('logo-forest', FOREST), ('logo-parchment', PARCH)]:
     t.resize((w, round(t.height * w / t.width)), Image.LANCZOS).save(f'{OUT}/{name}.png')
 print('logo size', logo.size)
 
-# Small mark for icons: the two paths and the point, cut from the wordmark (everything left of the M).
-cols = [x for x in range(alpha.width) if alpha.crop((x, 0, x + 1, alpha.height)).getbbox()]
-gap_start = next(x for i, x in enumerate(cols[:-1]) if cols[i + 1] - x > 12 and x > 200)
-mark_a = alpha.crop((0, 0, gap_start + 1, alpha.height)); mark_a = mark_a.crop(mark_a.getbbox())
-print('mark size', mark_a.size)
-for size in [512, 180, 64]:
-    S = size * 4
-    tile = Image.new('RGBA', (S, S), (0, 0, 0, 0))
-    ImageDraw.Draw(tile).rounded_rectangle((0, 0, S - 1, S - 1), radius=round(S * 0.19), fill=FOREST + (255,))
-    box = round(S * 0.70); sc = box / max(mark_a.size)
-    m = mark_a.resize((round(mark_a.width * sc), round(mark_a.height * sc)), Image.LANCZOS)
-    tile.paste(tint(PARCH, m), ((S - m.width) // 2, (S - m.height) // 2), m)
-    tile.resize((size, size), Image.LANCZOS).save(f'{OUT}/icon-{size}.png')
+# Icons: static/favicon.svg is the small mark (brand/images/mark.svg) in parchment on a forest tile.
+# The PNG sizes are rendered from it with headless Chrome by tools/icons.mjs.

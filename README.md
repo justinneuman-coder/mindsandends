@@ -39,9 +39,9 @@ Both `mindsandends.org` and `mindsandends.com` are attached to the Worker as cus
 
 ## Brand
 
-`brand/BRAND-IDENTITY.md` is the brand guide (version 1.0), and `brand/images/` holds the five original PNGs, unchanged. The site never serves those originals. `python3 -I tools/images.py` derives the smaller web copies, the light and dark wordmark and the icons into `static/img/`; run it again if an original changes.
+`brand/BRAND-IDENTITY.md` is the brand guide (version 1.0), and `brand/images/` holds the five original PNGs, unchanged. The site never serves those originals. `python3 -I tools/images.py` derives the smaller web copies, and the light and dark wordmark into `static/img/`; run it again if an original changes.
 
-The icon is the two paths and the point cut from the wordmark. It is a stand-in until there is a vector master and a purpose-drawn small mark.
+The small mark is `brand/images/mark.svg`: two paths approaching a point. `static/favicon.svg` sets it in parchment on a forest tile, and `tools/icons.mjs` renders the PNG sizes from that file. The full wordmark is still raster artwork without a vector master.
 
 ## Fonts
 
