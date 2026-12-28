@@ -2,6 +2,7 @@
 // Words that change often live in data/*.json; page structure lives here.
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { execSync } from 'node:child_process';
 
 const ORIGIN = 'https://mindsandends.org';
 const CONTACT = 'info@ultra-normal.com';
@@ -333,5 +334,9 @@ out('about/index.html', about);
 out('404.html', notFound);
 const paths = ['/', ...NAV.map(([h]) => h)];
 out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `  <url><loc>${ORIGIN}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
+// version.txt names the commit a deployment was built from, so a deploy can be checked from outside.
+let commit = process.env.WORKERS_CI_COMMIT_SHA || '';
+if (!commit) { try { commit = execSync('git rev-parse HEAD', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch { commit = 'unknown'; } }
+out('version.txt', commit.slice(0, 7) + '\n');
 out('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 console.log(`Built ${paths.length} pages, ${TOTAL} questions (${counts.running} running, ${counts.design} in design, ${counts.open} open).`);

@@ -24,12 +24,11 @@ The mission statement and the About page are in `build.mjs`.
 
 ## Deploy on Cloudflare
 
-1. In the Cloudflare dashboard, go to Workers & Pages, choose Create, and import this repository.
-2. Build command: `node build.mjs`. Deploy command: `npx wrangler deploy`. (`wrangler.jsonc` tells Cloudflare to serve `dist/`.)
-3. Under the new project's Settings, add the custom domain `mindsandends.org`.
-4. Point `mindsandends.com` at it with a redirect rule to `https://mindsandends.org`.
+The site is served by the Cloudflare Worker named `mindsandends`, which is connected to this repository (Worker, Settings, Builds). Build command: `node build.mjs`. Deploy command: `npx wrangler deploy`. `wrangler.jsonc` tells Cloudflare to serve `dist/`.
 
-After that, every push to `main` redeploys the site.
+Every push to `main` redeploys the site. `https://mindsandends.org/version.txt` shows the first seven characters of the commit that is live.
+
+Both `mindsandends.org` and `mindsandends.com` are attached to the Worker as custom domains.
 
 ## Rules the site keeps
 
