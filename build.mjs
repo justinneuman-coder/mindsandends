@@ -10,6 +10,7 @@ const Q = read('questions.json');
 const EXPS = read('experiments.json');
 const WRITING = read('writing.json');
 const NOTES = read('notebook.json');
+const ELSEWHERE = read('elsewhere.json');
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -239,15 +240,25 @@ ${EXPS.map(expBlock).join('\n')}
 const writing = page({
   path: '/writing/',
   title: 'Writing',
-  description: 'Essays and commentary by Justin Neuman on artificial intelligence, attention, work and the humanities.',
+  description: 'Essays and commentary by Justin Neuman, with his online courses and software.',
   body: `<div class="col">
   <h1>Writing</h1>
-  <p class="lede">Published essays and commentary by Justin Neuman on artificial intelligence and what it asks of us.</p>
+  <p class="lede">Published essays and commentary by Justin Neuman.</p>
 </div>
 <ul class="pieces wide">
 ${WRITING.map((w) => `  <li>
     <div class="t"><a href="${w.url}">${esc(w.title)}</a></div>
     <div class="m">${esc(w.venue)}, <time datetime="${w.date}">${longDate(w.date)}</time></div>
+  </li>`).join('\n')}
+</ul>
+<div class="col">
+  <h2>Courses and software</h2>
+</div>
+<ul class="pieces wide">
+${ELSEWHERE.map((e) => `  <li>
+    <div class="t"><a href="${e.url}">${esc(e.name)}</a></div>
+    <div class="m">${esc(e.kind)}</div>
+    <p class="about">${esc(e.what)}</p>
   </li>`).join('\n')}
 </ul>`,
 });
@@ -285,7 +296,7 @@ const about = page({
   <p>Every question on <a href="/questions/">the list</a> is meant to get an experiment: a situation that anyone can put to any AI model, with the result published. Where an experiment draws on a philosopher’s or a writer’s account of the good, a person who knows that text reads the experiment before it is used. The <a href="/experiments/">experiments page</a> says what each one can and can’t show.</p>
 
   <h2>How AI is used here</h2>
-  <p>This site is made with AI tools. Claude, a model made by Anthropic, built these pages and drafted their text from Justin Neuman’s notes and direction, and he is responsible for what they say. The experiments are run on models from several companies. Because AI models are the subjects of these experiments, no AI writes and judges a case alone.</p>
+  <p>Minds &amp; Ends makes this site with AI tools. Claude, a model made by Anthropic, is used to write the code, check sources and draft copy, and nothing is published until a person has read and approved it. The experiments are run on models from several companies. Because AI models are the subjects of these experiments, no AI writes and judges a case alone.</p>
 
   <h2>What we keep</h2>
   <p>Nothing. This site sets no cookies, runs no analytics and serves its own fonts, so reading it sends nothing about you to anyone but the host that delivers the page.</p>

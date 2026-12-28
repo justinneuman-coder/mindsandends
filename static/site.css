@@ -184,3 +184,5 @@ p { margin: 1rem 0 0; }
   body { background: #fff; color: #000; }
 }
 .qs.lead-in { margin-top: 3rem; }
+.pieces .about { margin: 0.5rem 0 0; max-width: var(--measure); }
+.pieces + .col h2 { margin-top: 3.4rem; }

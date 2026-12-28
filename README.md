@@ -18,6 +18,7 @@ Most of what changes lives in `data/`:
 - `experiments.json`: the experiments and what each can show.
 - `writing.json`: published pieces, newest first. Only add a link that has been opened and checked.
 - `notebook.json`: dated entries, newest first.
+- `elsewhere.json`: courses and software listed under Writing.
 
 The mission statement and the About page are in `build.mjs`.
 
