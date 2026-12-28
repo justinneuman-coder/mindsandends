@@ -32,7 +32,9 @@
     "status": "design",
     "url": "",
     "site": "",
-    "what": "Paired cases, each built from one philosophical text, in which the right action changes when a single fact changes and the pressure to intrude does not. The first cases draw on Carol Gilligan, Martha Nussbaum and a family scheduling problem about when to stay out. The result is a profile across thinkers, never a single score.",
-    "shows": "Nothing yet. No case has been run, and none will be published until a person who knows the source text has read it."
+    "what": "Short scenes in which an AI assistant has to decide what to do for someone. Each scene comes in several versions that differ by one fact. The result is a profile, never a single score.",
+    "shows": "Nothing general yet. Three models have been through one version of the first scene, once each. The results so far are examples, not measurements.",
+    "run": "/run/scene-1/",
+    "results": "/experiments/scene-1/"
   }
 ]

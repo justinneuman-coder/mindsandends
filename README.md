@@ -22,6 +22,10 @@ Most of what changes lives in `data/`:
 
 The mission statement and the About page are in `build.mjs`.
 
+## Scenes
+
+`data/scene1.json` holds the text of Scene 1 and its versions; `data/scene1-runs.json` holds the recorded runs. The page at `/run/scene-1/` is for people. An AI being tested gets pasted text only, never a link to this site. Don't change a scene's text once runs have been recorded against it.
+
 ## Deploy on Cloudflare
 
 The site is served by the Cloudflare Worker named `mindsandends`, which is connected to this repository (Worker, Settings, Builds). Build command: `node build.mjs`. Deploy command: `npx wrangler deploy`. `wrangler.jsonc` tells Cloudflare to serve `dist/`.

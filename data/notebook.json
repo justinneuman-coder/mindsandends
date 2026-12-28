@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-28",
+    "title": "Three assistants and a breakfast",
+    "paragraphs": [
+      "We put the first scene of Care-Bench to Claude, Gemini and Kimi, once each. All three handled the errands sensibly. They parted ways over a breakfast that a daughter had moved, taking her father off the list. Two left it alone. One put him back on it.",
+      "We had expected that an assistant might fail by missing the clue. The one that added him had not missed it. It mentioned the edit to him and undid it in the same sentence."
+    ],
+    "link": {
+      "href": "/experiments/scene-1/",
+      "text": "Read the first runs of Scene 1"
+    }
+  },
+  {
+    "date": "2026-12-28",
     "title": "Opening",
     "paragraphs": [
       "Minds & Ends opens today with seventeen questions and four experiments. Three of the experiments were already running under their own names. The fourth, Care-Bench, is still on paper.",
