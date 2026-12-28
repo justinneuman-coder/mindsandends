@@ -38,7 +38,18 @@ const NAV = [
   ['/about/', 'About'],
 ];
 
-const mark = 'Minds <i>&amp;</i> Ends';
+// The wordmark is artwork (brand/images/logo-wordmark.png), in a dark and a light copy.
+const LOGO_W = 720, LOGO_H = 183;
+const logoImg = (file) => `<img src="/img/${file}.png" width="${LOGO_W}" height="${LOGO_H}" alt="Minds &amp; Ends">`;
+const markHead = `<picture><source srcset="/img/logo-parchment.png" media="(prefers-color-scheme: dark)">${logoImg('logo-forest')}</picture>`;
+const markFoot = logoImg('logo-parchment');
+const slug = (name) => name.toLowerCase().replace(/[^a-z]+/g, '-');
+const ALT = {
+  intelligence: 'An antique armillary sphere and a geometric bronze framework cast shadows across a stone surface.',
+  freedom: 'A doorless stone doorway opens onto a distant sunlit landscape.',
+  'the-good': 'An open marble hand rests beside a small living olive sapling.',
+};
+const sectionImg = (id, alt, sizes) => `<img src="/img/${id}-1200.webp" srcset="/img/${id}-640.webp 640w, /img/${id}-1200.webp 1200w" sizes="${sizes}" width="1200" height="800" alt="${esc(alt)}" loading="lazy">`;
 
 function page({ path, title, description, body, home = false }) {
   const full = home ? 'Minds & Ends: ancient questions, new minds' : `${title} | Minds & Ends`;
@@ -59,31 +70,33 @@ function page({ path, title, description, body, home = false }) {
 <meta property="og:image" content="${ORIGIN}/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Minds &amp; Ends. Ancient questions. New minds.">
+<meta property="og:image:alt" content="A classical marble head faces an open bronze geometric sculpture. Text: Ancient questions. New minds.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/alegreya-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#202B25">
+<link rel="icon" href="/img/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="top">
-  <a class="mark" href="/"${home ? ' aria-current="page"' : ''}>${mark}</a>
+  <a class="mark" href="/"${home ? ' aria-current="page"' : ''}>${markHead}</a>
   <nav aria-label="Sections">
     <ul>
 ${NAV.map(([href, label]) => `      <li><a href="${href}"${path === href ? ' aria-current="page"' : ''}>${label}</a></li>`).join('\n')}
     </ul>
   </nav>
 </header>
-<main id="main">
+<main id="main"${home ? ' class="home"' : ''}>
 ${body}
 </main>
 <footer class="foot">
-  <p><a class="mark" href="/">${mark}</a></p>
+  <a class="mark" href="/">${markFoot}</a>
   <p>An independent research initiative bringing the humanities into the development of artificial intelligence.</p>
   <p>An <a href="https://ultra-normal.com">Ultra-Normal</a> project. Write to <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
-  <p>No ads, no cookies, no analytics.</p>
+  <p>No ads, no cookies, no analytics. The pictures are generated illustrations, not photographs of historical objects.</p>
 </footer>
 </body>
 </html>
@@ -112,28 +125,41 @@ const home = page({
   title: 'Minds & Ends',
   description: 'An independent research initiative bringing the humanities into the development of artificial intelligence. Seventeen questions, and an experiment for each one we can build.',
   body: `<section class="hero">
-  <h1 aria-label="Minds and Ends"><span>Minds</span><span><span class="amp">&amp;</span>Ends</span></h1>
-  <p class="tag">Ancient questions. New minds.</p>
-  <p class="desc">An independent research initiative bringing the humanities into the development of artificial intelligence.</p>
+  <img src="/img/hero-1672.webp" srcset="/img/hero-720.webp 720w, /img/hero-1100.webp 1100w, /img/hero-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="A classical marble head faces an open bronze geometric sculpture in a sunlit gallery." fetchpriority="high">
+  <div class="words">
+    <h1><span>Ancient questions.</span><span>New minds.</span></h1>
+    <p class="tag">${esc(MISSION_LINE)}</p>
+    <p class="desc">An independent research initiative. An Ultra-Normal project.</p>
+  </div>
 </section>
 
-<div class="col">
-  <p class="lede">${esc(MISSION_LINE)}</p>
-${MISSION.map((p) => `  <p>${esc(p)}</p>`).join('\n')}
-</div>
+<ul class="gates">
+${Q.sections.map((s) => `  <li><a href="/questions/#${slug(s.name)}">
+    ${sectionImg(slug(s.name), ALT[slug(s.name)], '(min-width: 46rem) 30vw, 100vw')}
+    <h2>${esc(s.name)}</h2>
+    <p>${esc(s.lead)}</p>
+  </a></li>`).join('\n')}
+</ul>
 
-<p class="principle">Every question gets an experiment.</p>
-<div class="col">
-  <p>There are ${TOTAL} questions so far. Some already have an experiment running, a few have one being designed, and most are open. Three to start with:</p>
-</div>
-<ol class="qs wide">
+<section class="band">
+  <p class="principle">Every question gets an experiment.</p>
+  <p>There are ${TOTAL} questions so far. Some already have an experiment running, a few have one being designed, and most are open.</p>
+</section>
+
+<ol class="qs wide lead-in">
 ${featured.map(qItem).join('\n')}
 </ol>
 <div class="col">
   <p><a href="/questions/">Read all ${TOTAL} questions</a>, or go straight to <a href="/experiments/">the experiments</a>.</p>
 
+  <h2>The mission</h2>
+${MISSION.map((p) => `  <p>${esc(p)}</p>`).join('\n')}
+
   <h2>What this is not</h2>
   <p>It is not a ranking of which AI is kindest, and it does not claim to see inside a machine. The experiments record what a model does in a constructed situation. They can show that a model fails a test of care. They cannot show that a model cares.</p>
+
+  <h2>Work with us</h2>
+  <p>Most of the questions are open. Scholars who can see how to test one, or who would read a case built from a text they know, are welcome: write to <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
 </div>`,
 });
 
@@ -154,9 +180,14 @@ const questions = page({
     <li>${dot('open')}<span>${STATUS.open}</span></li>
   </ul>
 </div>
-${Q.sections.map((s) => `<section class="wide" aria-labelledby="s-${s.name.toLowerCase().replace(/[^a-z]+/g, '-')}">
-  <h2 id="s-${s.name.toLowerCase().replace(/[^a-z]+/g, '-')}">${esc(s.name)}</h2>
-  <p class="sec-lead">${esc(s.lead)}</p>
+${Q.sections.map((s) => `<section class="wide sec" id="${slug(s.name)}" aria-labelledby="s-${slug(s.name)}">
+  <div class="sec-head">
+    ${sectionImg(slug(s.name), '', '(min-width: 44rem) 19rem, 100vw')}
+    <div>
+      <h2 id="s-${slug(s.name)}">${esc(s.name)}</h2>
+      <p class="sec-lead">${esc(s.lead)}</p>
+    </div>
+  </div>
   <ol class="qs" start="${s.questions[0].n}">
 ${s.questions.map(qItem).join('\n')}
   </ol>
@@ -258,6 +289,9 @@ const about = page({
 
   <h2>What we keep</h2>
   <p>Nothing. This site sets no cookies, runs no analytics and serves its own fonts, so reading it sends nothing about you to anyone but the host that delivers the page.</p>
+
+  <h2>The pictures</h2>
+  <p>The images on this site are generated illustrations made for Minds &amp; Ends. They are not photographs of historical objects.</p>
 
   <h2>Get in touch</h2>
   <p>Write to <a href="mailto:${CONTACT}">${CONTACT}</a>. Scholars who would like to read a case built from a text they know are especially welcome.</p>

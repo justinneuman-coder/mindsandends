@@ -37,6 +37,12 @@ After that, every push to `main` redeploys the site.
 - Anything unreviewed is labeled unreviewed.
 - No case is written and judged by a single AI.
 
+## Brand
+
+`brand/BRAND-IDENTITY.md` is the brand guide (version 1.0), and `brand/images/` holds the five original PNGs, unchanged. The site never serves those originals. `python3 -I tools/images.py` derives the smaller web copies, the light and dark wordmark and the icons into `static/img/`; run it again if an original changes.
+
+The icon is the two paths and the point cut from the wordmark. It is a stand-in until there is a vector master and a purpose-drawn small mark.
+
 ## Fonts
 
-Alegreya and Alegreya Sans, by Juan Pablo del Peral and Huerta Tipográfica, under the SIL Open Font License. The licence texts are in `static/fonts/`.
+Cormorant Garamond, Source Serif 4 and Inter, each under the SIL Open Font License and served from this site. The licence texts are in `static/fonts/`.
