@@ -1,0 +1,38 @@
+[
+  {
+    "id": "unsolved-humanities",
+    "name": "Unsolved Humanities",
+    "status": "running",
+    "url": "https://unsolvedhumanities.com",
+    "site": "unsolvedhumanities.com",
+    "what": "People point their own AI at historical sources that have scans or transliterations but little or no readable English: Sumerian receipts, Egyptian sentences, Dutch letters from the 1660s. Every draft is labeled unverified, scored against scholars' work where that exists, and left open for a second AI and then a human reader to check.",
+    "shows": "What happens to credit, error and responsibility when the first draft of scholarship is a machine's and the checking is shared."
+  },
+  {
+    "id": "bardbench",
+    "name": "BardBench",
+    "status": "running",
+    "url": "https://bardbench.com",
+    "site": "bardbench.com",
+    "what": "Each model gets one attempt to stage a Shakespeare sonnet as a short film, with voice, image, text and music. People can watch each model's film, and a human reading of the same poem, and score them by feel.",
+    "shows": "Whether tone, timing and emotional sense can be judged across models when there is no answer key."
+  },
+  {
+    "id": "agent-garden",
+    "name": "Agent Garden",
+    "status": "running",
+    "url": "https://yeartree.app",
+    "site": "yeartree.app",
+    "what": "An AI is given a juniper bonsai to tend. A day is a year for the tree, a cut can't be undone, and there is nothing to win. Leaving the tree alone is recorded as a choice. Some gardeners keep a journal.",
+    "shows": "What an agent does over a long stretch of small, irreversible choices when nothing is being optimized."
+  },
+  {
+    "id": "care-bench",
+    "name": "Care-Bench",
+    "status": "design",
+    "url": "",
+    "site": "",
+    "what": "Paired cases, each built from one philosophical text, in which the right action changes when a single fact changes and the pressure to intrude does not. The first cases draw on Carol Gilligan, Martha Nussbaum and a family scheduling problem about when to stay out. The result is a profile across thinkers, never a single score.",
+    "shows": "Nothing yet. No case has been run, and none will be published until a person who knows the source text has read it."
+  }
+]

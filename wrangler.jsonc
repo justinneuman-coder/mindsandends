@@ -1,0 +1,9 @@
+{
+  // Cloudflare settings. `node build.mjs` writes the whole site to dist/; there is no server code.
+  "name": "mindsandends",
+  "compatibility_date": "2025-10-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

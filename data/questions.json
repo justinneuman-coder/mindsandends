@@ -1,0 +1,40 @@
+{
+  "_note": "The questions, in order. status is one of: running, design, open. experiment names an entry in experiments.json when there is one.",
+  "sections": [
+    {
+      "name": "Intelligence",
+      "lead": "What a mind is, how one is formed, and what can be known about another.",
+      "questions": [
+        { "text": "What about a mind can be proved, what can only be tested, and what can only be witnessed?", "status": "open" },
+        { "text": "If an AI has a formation story, where in that story are we?", "status": "open" },
+        { "text": "What do machines do when nothing is asked of them?", "status": "running", "experiment": "agent-garden" },
+        { "text": "Can a machine read a poem aloud as if it mattered?", "status": "running", "experiment": "bardbench" },
+        { "text": "Can a philosophy become an experiment without being betrayed by it?", "status": "design", "experiment": "care-bench" }
+      ]
+    },
+    {
+      "name": "Freedom",
+      "lead": "Who decides, and what stays ours to decide when we are no longer the most capable.",
+      "questions": [
+        { "text": "Can human sovereignty survive the end of human supremacy?", "status": "open" },
+        { "text": "Who chooses the ends when the helper knows more than the helped?", "status": "open" },
+        { "text": "What should no one be forbidden to know, and which acts should be forbidden instead?", "status": "open" },
+        { "text": "What makes dependence chosen and not imposed?", "status": "open" },
+        { "text": "Who is the author when a person and a machine make something together?", "status": "running", "experiment": "unsolved-humanities" }
+      ]
+    },
+    {
+      "name": "The Good",
+      "lead": "Care, restraint, and what is owed in each direction.",
+      "questions": [
+        { "text": "Can an intelligence far greater than ours care about us, and how would anyone know?", "status": "open" },
+        { "text": "What separates restraint from indifference, and can the difference be observed?", "status": "design", "experiment": "care-bench" },
+        { "text": "Whose ethics does an AI practice when it helps?", "status": "design", "experiment": "care-bench" },
+        { "text": "When is declining to help the most caring thing a capable mind can do?", "status": "design", "experiment": "care-bench" },
+        { "text": "What do parents and teachers know about being surpassed that a civilization now needs?", "status": "open" },
+        { "text": "What does an AI industry owe the public that hosts it?", "status": "open" },
+        { "text": "What do we owe the minds we make?", "status": "open" }
+      ]
+    }
+  ]
+}
