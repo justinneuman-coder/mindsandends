@@ -217,3 +217,13 @@ p { margin: 1rem 0 0; }
 .run summary { cursor: pointer; font-family: var(--sans); font-weight: 600; font-size: 0.9rem; }
 .run h3 { font-family: var(--sans); font-size: 0.84rem; line-height: 1.4; margin-top: 1.4rem; }
 .run .scene { max-height: none; margin-top: 0.6rem; }
+
+/* Library */
+.shelf { scroll-margin-top: 1rem; }
+.shelf h2 { font-size: clamp(1.6rem, 3vw, 2rem); max-width: 40rem; }
+.works { list-style: none; margin: 1.2rem 0 0; padding: 0; }
+.works li { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.works p { margin: 0.3rem 0 0; max-width: 42rem; }
+.works .cite { margin-top: 0; }
+.works .begin { color: var(--soft); }
+.works .m { font-family: var(--sans); font-size: 0.8rem; color: var(--soft); }

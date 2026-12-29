@@ -18,6 +18,7 @@ Most of what changes lives in `data/`:
 - `experiments.json`: the experiments and what each can show.
 - `writing.json`: published pieces, newest first. Only add a link that has been opened and checked.
 - `notebook.json`: dated entries, newest first.
+- `library.json`: the Library. `q` is the number of the question a work is shelved under, so check these if questions are renumbered. Add a `note` only with a `by`: the name or initials of a person who has read the work. Cite only what has been opened and checked.
 - `elsewhere.json`: courses and software listed under Writing.
 
 The mission statement and the About page are in `build.mjs`.

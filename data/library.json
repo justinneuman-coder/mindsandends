@@ -1,0 +1,250 @@
+[
+  {
+    "q": 1,
+    "author": "Patrick Butlin, Robert Long, Eric Elmoznino, Yoshua Bengio, Jonathan Birch, and fourteen others",
+    "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+    "kind": "paper",
+    "pub": "arXiv 2308.08708, 2023",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2308.08708",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 1,
+    "author": "Jonathan Birch",
+    "title": "AI Consciousness: A Centrist Manifesto",
+    "kind": "paper",
+    "pub": "PhilArchive, 2025",
+    "links": [
+      {
+        "label": "PhilArchive",
+        "url": "https://philarchive.org/rec/BIRACA-4"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "author": "Yijia Shao, Tianshi Li, Weiyan Shi, Yanchen Liu, and Diyi Yang",
+    "title": "PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action",
+    "kind": "paper",
+    "pub": "NeurIPS 2024, Datasets and Benchmarks Track",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2409.00138",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 9,
+    "author": "Eva Feder Kittay",
+    "title": "Love’s Labor: Essays on Women, Equality and Dependency",
+    "kind": "book",
+    "pub": "Second edition. Routledge, 2020. First published 1999",
+    "start": "Part 1, on the requirements of dependency",
+    "links": [
+      {
+        "label": "Routledge",
+        "url": "https://www.routledge.com/Loves-Labor-Essays-on-Women-Equality-and-Dependency/Kittay/p/book/9781138089921"
+      }
+    ]
+  },
+  {
+    "q": 9,
+    "author": "Mrinank Sharma, Miles McCain, Raymond Douglas, and David Duvenaud",
+    "title": "Who’s in Charge? Disempowerment Patterns in Real-World LLM Usage",
+    "kind": "paper",
+    "pub": "arXiv 2601.19062, 2026",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.19062",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 9,
+    "author": "Benjamin Sturgeon, Daniel Samuelson, Jacob Haimes, and Jacy Reese Anthis",
+    "title": "HumanAgencyBench: Scalable Evaluation of Human Agency Support in AI Assistants",
+    "kind": "paper",
+    "pub": "arXiv 2509.08494, 2025",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.08494",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 12,
+    "author": "Iris Murdoch",
+    "title": "The Sovereignty of Good",
+    "kind": "book",
+    "pub": "Routledge & Kegan Paul, 1970",
+    "start": "“The Idea of Perfection,” the first of its three essays",
+    "links": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy on Murdoch",
+        "url": "https://plato.stanford.edu/entries/murdoch/",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 13,
+    "author": "Carol Gilligan",
+    "title": "In a Different Voice: Psychological Theory and Women’s Development",
+    "kind": "book",
+    "pub": "Harvard University Press, 1982",
+    "links": [
+      {
+        "label": "Harvard",
+        "url": "https://inclusionandbelongingtaskforce.harvard.edu/publications/different-voice-psychological-theory-and-women%E2%80%99s-development"
+      }
+    ]
+  },
+  {
+    "q": 13,
+    "author": "Nel Noddings",
+    "title": "Caring: A Relational Approach to Ethics and Moral Education",
+    "kind": "book",
+    "pub": "Second edition, updated. University of California Press, 2013. First published 1984 as *Caring: A Feminine Approach to Ethics and Moral Education*",
+    "start": "Chapter 8, “Moral Education”",
+    "links": [
+      {
+        "label": "University of California Press",
+        "url": "https://www.ucpress.edu/books/caring/paper"
+      }
+    ]
+  },
+  {
+    "q": 13,
+    "author": "Bernard Williams",
+    "title": "Ethical Consistency",
+    "kind": "paper",
+    "pub": "In *Problems of the Self: Philosophical Papers 1956–1972*. Cambridge University Press, 1973, pp. 166–186",
+    "links": [
+      {
+        "label": "Cambridge",
+        "url": "https://cambridge.org/core/books/problems-of-the-self/ethical-consistency/1B123FCEB45C2D43EF56EE80B930469B"
+      }
+    ]
+  },
+  {
+    "q": 13,
+    "author": "Martha C. Nussbaum",
+    "title": "The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy",
+    "kind": "book",
+    "pub": "Revised edition. Cambridge University Press, 2001. First published 1986",
+    "start": "Chapter 2, on Aeschylus",
+    "links": [
+      {
+        "label": "Review in Bryn Mawr Classical Review",
+        "url": "https://bmcr.brynmawr.edu/?p=23060",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 13,
+    "author": "María Lugones",
+    "title": "Playfulness, “World”-Travelling, and Loving Perception",
+    "kind": "paper",
+    "pub": "*Hypatia* 2, no. 2 (1987), pp. 3–19",
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1111/j.1527-2001.1987.tb01062.x"
+      }
+    ]
+  },
+  {
+    "q": 13,
+    "author": "Eve Kosofsky Sedgwick",
+    "title": "Epistemology of the Closet",
+    "kind": "book",
+    "pub": "University of California Press, 1990. Updated with a new preface, 2008",
+    "links": [
+      {
+        "label": "University of California Press",
+        "url": "https://www.ucpress.edu/books/epistemology-of-the-closet-updated-with-a-new-preface/paper"
+      }
+    ]
+  },
+  {
+    "q": 14,
+    "author": "Sara Ruddick",
+    "title": "Maternal Thinking: Toward a Politics of Peace",
+    "kind": "book",
+    "pub": "Second edition, with a new preface. Beacon Press, 1995. First published 1989",
+    "links": [
+      {
+        "label": "Beacon Press",
+        "url": "https://www.beacon.org/Maternal-Thinking-P204.aspx"
+      }
+    ]
+  },
+  {
+    "q": 14,
+    "author": "Verona Teo, Raghav Jain, Tobias Gerstenberg, and Max Kleiman-Weiner",
+    "title": "AI Assistants Overassist",
+    "kind": "paper",
+    "pub": "arXiv 2607.21306, 2026",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2607.21306",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 15,
+    "author": "Erik H. Erikson",
+    "title": "Childhood and Society",
+    "kind": "book",
+    "pub": "W. W. Norton, 1950",
+    "start": "The discussion of generativity and stagnation",
+    "links": [
+      {
+        "label": "Springer reference entry on generativity",
+        "url": "https://link.springer.com/referenceworkentry/10.1007/978-0-387-79061-9_1218"
+      }
+    ]
+  },
+  {
+    "q": 17,
+    "author": "Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, Kyle Fish, Jacqueline Harding, Jacob Pfau, Toni Sims, Jonathan Birch, and David Chalmers",
+    "title": "Taking AI Welfare Seriously",
+    "kind": "paper",
+    "pub": "arXiv 2411.00986, 2024",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2411.00986",
+        "free": true
+      }
+    ]
+  },
+  {
+    "q": 17,
+    "author": "Eric Schwitzgebel, with Mara Garza",
+    "title": "Designing AI with Rights, Consciousness, Self-Respect, and Freedom",
+    "kind": "paper",
+    "pub": "Author’s draft, June 2018",
+    "links": [
+      {
+        "label": "Author’s copy",
+        "url": "https://faculty.ucr.edu/~eschwitz/SchwitzPapers/AIRights2-180604.pdf",
+        "free": true
+      }
+    ]
+  }
+]

@@ -36,6 +36,7 @@ const MISSION = [
 const NAV = [
   ['/questions/', 'Questions'],
   ['/experiments/', 'Experiments'],
+  ['/library/', 'Library'],
   ['/writing/', 'Writing'],
   ['/notebook/', 'Notebook'],
   ['/about/', 'About'],
@@ -236,6 +237,35 @@ ${EXPS.map(expBlock).join('\n')}
     <li>Anything a person with the right expertise has not checked is labeled as unchecked.</li>
     <li>No case is both written and judged by a single AI.</li>
   </ul>
+</div>`,
+});
+
+// ---------- Library ----------
+const LIB = read('library.json');
+const work = (w) => `    <li>
+      <p class="cite">${esc(w.author)}. ${w.kind === 'book' ? `<cite>${esc(w.title)}</cite>.` : `“${esc(w.title.replace(/“/g, '‘').replace(/”/g, '’'))}.”`} ${esc(w.pub).replace(/\*([^*]+)\*/g, '<cite>$1</cite>')}.</p>
+${w.start ? `      <p class="begin">Start with: ${esc(w.start)}</p>\n` : ''}${w.note ? `      <p>${esc(w.note)} <span class="by">${esc(w.by)}</span></p>\n` : ''}      <p class="m">${w.links.map((l) => `<a href="${esc(l.url)}">${esc(l.label)}</a>${l.free ? ' (free to read)' : ''}`).join(', ')}</p>
+    </li>`;
+const shelves = allQs.filter((q) => LIB.some((w) => w.q === q.n));
+const library = page({
+  path: '/library/',
+  title: 'Library',
+  description: 'A research bibliography for the questions Minds & Ends is asking, with philosophy, literary theory and AI research on the same shelves.',
+  body: `<div class="col">
+  <h1>Library</h1>
+  <p class="lede">Reading for the questions we’re asking, with philosophy, literary theory and AI research on the same shelves.</p>
+  <p>There are ${LIB.length} works so far, arranged by <a href="/questions/">question</a>. ${LIB.some((w) => w.note) ? 'Notes are signed by the person who wrote them.' : 'Notes on each one are still to come. Every note will be signed by someone who has read the work.'}</p>
+  <p>Some works belong on several shelves. We’ve put each where we’d send a student first. If something important is missing, or you’d like to write a note, <a href="mailto:${CONTACT}?subject=${encodeURIComponent('Minds & Ends: the Library')}">write to us</a>.</p>
+</div>
+${shelves.map((q) => `<section class="wide shelf" id="q${q.n}" aria-labelledby="h${q.n}">
+  <h2 id="h${q.n}">${esc(q.text)}</h2>
+  <ul class="works">
+${LIB.filter((w) => w.q === q.n).map(work).join('\n')}
+  </ul>
+</section>`).join('\n')}
+<div class="col">
+  <h2>Where the list came from</h2>
+  <p>The works on machine consciousness and welfare come from a bibliography by Justin Neuman, “AI Personhood, Consciousness, and Moral Standing” (February 2026). The rest were gathered while designing <a href="/experiments/#care-bench">Care-Bench</a>. Claude and GPT both suggested works, and Claude checked each citation against a catalog, publisher or author page.</p>
 </div>`,
 });
 
@@ -449,6 +479,7 @@ const out = (p, html) => { const f = join('dist', p); mkdirSync(dirname(f), { re
 out('index.html', home);
 out('questions/index.html', questions);
 out('experiments/index.html', experiments);
+out('library/index.html', library);
 out('writing/index.html', writing);
 out('notebook/index.html', notebook);
 out('about/index.html', about);
