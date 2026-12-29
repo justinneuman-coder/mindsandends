@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-29",
+    "title": "Five provocations",
+    "by": "Justin Neuman",
+    "paragraphs": [
+      "These began as slides for a class at The New School in the spring of 2026. This version is rewritten for the web, with a new order, new pictures and the readings that go with each question.",
+      "It starts with how many Claudes there are, because everyone can have an opinion on that one without losing their heads."
+    ],
+    "link": {
+      "href": "/provocations/",
+      "text": "See the provocations"
+    }
+  },
+  {
+    "date": "2026-12-29",
     "title": "What nobody said",
     "by": "Justin Neuman and Claude",
     "paragraphs": [
@@ -27,7 +40,8 @@
         "href": "https://mustafa-suleyman.ai/a-warning-about-model-welfare"
       },
       {
-        "text": "Justin Neuman, “Five Provocations on AI Personhood, Consciousness, and Moral Understanding,” course slides, Spring 2026"
+        "text": "Justin Neuman, “Five Provocations on AI Personhood, Consciousness, and Moral Standing,” course slides, Spring 2026",
+        "href": "/provocations/"
       }
     ]
   },

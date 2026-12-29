@@ -227,3 +227,29 @@ p { margin: 1rem 0 0; }
 .works .cite { margin-top: 0; }
 .works .begin { color: var(--soft); }
 .works .m { font-family: var(--sans); font-size: 0.8rem; color: var(--soft); }
+
+/* Five Provocations: the pictures sit on their own near-black green, edge to edge. */
+.prov { margin: calc(-1 * clamp(2rem, 6vw, 4.5rem)) calc(-1 * var(--gutter)) -4rem; padding-bottom: 5rem; background: #0F1713; color: var(--me-parchment); }
+.prov .words { max-width: 74rem; margin: 0 auto; padding: 0 var(--gutter); }
+.prov header.words { padding-top: clamp(3rem, 9vw, 7rem); }
+.prov .note { color: #B9BAAD; }
+.prov section { padding-top: clamp(4rem, 9vw, 7.5rem); scroll-margin-top: 0; }
+.prov section.words { padding-top: clamp(3rem, 7vw, 5rem); }
+.prov section > img { width: 100%; max-height: 88vh; object-fit: cover; }
+.prov h2 { margin-top: 0; font-size: clamp(2.1rem, 5vw, 3.4rem); max-width: 20ch; }
+.prov section.words h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); max-width: 26ch; }
+.prov .split { padding-top: clamp(1.8rem, 4vw, 3rem); display: grid; gap: 2.4rem 5rem; }
+.prov .split p, .prov .kicker { max-width: 36rem; }
+.prov .lead { font-family: var(--display); font-size: 1.5rem; margin: 0 0 0.3rem; }
+.prov .kicker { font-family: var(--display); font-style: italic; font-weight: 500; font-size: clamp(1.45rem, 2.6vw, 1.85rem); line-height: 1.25; color: #D9BE8C; margin-top: 1.8rem; }
+.prov dl { margin: 1.8rem 0 0; display: grid; gap: 1.4rem 2.5rem; }
+.prov dt { font-family: var(--display); font-weight: 600; font-size: 1.5rem; line-height: 1.2; }
+.prov dd { margin: 0.25rem 0 0; }
+.prov .dates { gap: 1rem; max-width: 36rem; }
+.prov .dates div { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; }
+.prov .dates dd { margin: 0; }
+.prov .read h3 { font-size: 1.4rem; margin: 0; }
+.prov .read ul { list-style: none; margin: 0.6rem 0 0; padding: 0; font-family: var(--sans); font-size: 0.84rem; line-height: 1.55; color: #C9C8BA; max-width: 40rem; }
+.prov .read li { margin-top: 0.7rem; }
+.prov :focus-visible { outline-color: var(--me-parchment); }
+@media (min-width: 56rem) { .prov .split { grid-template-columns: 1fr 17rem; } .prov .terms { grid-template-columns: repeat(3, 1fr); } }

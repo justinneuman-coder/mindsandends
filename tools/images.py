@@ -28,3 +28,7 @@ print('logo size', logo.size)
 
 # Icons: static/favicon.svg is the small mark (brand/images/mark.svg) in parchment on a forest tile.
 # The PNG sizes are rendered from it with headless Chrome by tools/icons.mjs.
+
+# Pictures for /provocations/
+for n in ['how-many', 'corporation', 'therapist', 'delete', 'person', 'consciousness']:
+    webp(Image.open(f'{SRC}/provocations/{n}.png').convert('RGB'), f'prov-{n}', [1672, 900])

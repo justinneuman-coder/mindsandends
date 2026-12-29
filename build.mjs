@@ -12,6 +12,7 @@ const Q = read('questions.json');
 const EXPS = read('experiments.json');
 const WRITING = read('writing.json');
 const NOTES = read('notebook.json');
+const PROV = read('provocations.json');
 const ELSEWHERE = read('elsewhere.json');
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -312,6 +313,47 @@ ${e.paragraphs.map((p) => `    <p>${esc(p)}</p>`).join('\n')}${e.link ? `\n    <
 </div>`,
 });
 
+// ---------- Five Provocations ----------
+const it = (t) => esc(t).replace(/\*([^*]+)\*/g, '<i>$1</i>');
+const linked = ([t, href]) => `<li>${href ? `<a href="${esc(href)}">${it(t)}</a>` : it(t)}</li>`;
+const provocations = page({
+  path: '/provocations/',
+  title: 'Five Provocations',
+  description: 'Five questions about AI and personhood, and the one underneath them. Slides by Justin Neuman, with readings.',
+  body: `<div class="prov">
+  <header class="words">
+    <h1>Five Provocations</h1>
+    <p class="lede">and the question underneath them</p>
+    <p class="note">Justin Neuman. First thrown at students at The New School, Spring 2026.</p>
+  </header>
+  <section class="words">
+    <h2>Before we begin: three technical terms, not to be used as mere words</h2>
+    <dl class="terms">
+${PROV.terms.map(([t, d]) => `      <div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('\n')}
+    </dl>
+    <p class="kicker">You are no less a person when you are asleep. Your rights do not end in R.E.M. They don’t end under anesthesia, either… that’s when other people have to hold them for you.</p>
+  </section>
+${PROV.slides.map((s) => `  <section id="${s.id}">
+    <img src="/img/prov-${s.id}-1672.webp" srcset="/img/prov-${s.id}-900.webp 900w, /img/prov-${s.id}-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="${esc(s.alt)}"${s.n === 1 ? '' : ' loading="lazy"'}>
+    <div class="words split">
+      <div>
+        ${s.lead ? `<p class="lead">${esc(s.lead)}</p>\n        ` : ''}<h2>${s.n ? `${s.n}. ` : ''}${esc(s.title)}</h2>
+${s.body.map((p) => `        <p>${it(p)}</p>`).join('\n')}${s.dates ? `\n        <dl class="dates">\n${s.dates.map(([y, d]) => `          <div><dt>${y}</dt><dd>${it(d)}</dd></div>`).join('\n')}\n        </dl>` : ''}
+        <p class="kicker">${it(s.kicker)}</p>
+      </div>
+      <div class="read">
+        <h3>Read</h3>
+        <ul>${s.read.map(linked).join('')}</ul>
+      </div>
+    </div>
+  </section>`).join('\n')}
+  <section class="words read">
+    <h3>Sources for the facts</h3>
+    <ul>${PROV.sources.map(linked).join('')}</ul>
+  </section>
+</div>`,
+});
+
 // ---------- About ----------
 const about = page({
   path: '/about/',
@@ -487,12 +529,13 @@ out('experiments/index.html', experiments);
 out('library/index.html', library);
 out('writing/index.html', writing);
 out('notebook/index.html', notebook);
+out('provocations/index.html', provocations);
 out('about/index.html', about);
 out('404.html', notFound);
 out('run/scene-1/index.html', scene1);
 out('experiments/scene-1/index.html', scene1Results);
 out('scenes/scene-1.json', JSON.stringify(s1File));
-const paths = ['/', ...NAV.map(([h]) => h)];
+const paths = ['/', ...NAV.map(([h]) => h), '/provocations/'];
 out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `  <url><loc>${ORIGIN}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
 // version.txt names the commit a deployment was built from, so a deploy can be checked from outside.
 let commit = process.env.WORKERS_CI_COMMIT_SHA || '';

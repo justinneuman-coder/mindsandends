@@ -1,0 +1,47 @@
+{
+ "terms": [
+  ["Moral patient", "Can be wronged. Infants, animals, maybe rivers."],
+  ["Moral agent", "Can do wrong, and can owe. Adults, nations, companies."],
+  ["Person", "Usually both, plus standing: others have to answer to you."]
+ ],
+ "slides": [
+  {"id": "how-many", "n": 1, "title": "How many Claudes are there?",
+   "alt": "On an optical bench, one beam of light enters a glass cube and leaves as two.",
+   "body": ["Run the same conversation on two servers. One Claude? Two? The same one twice?", "If two… did we make a new someone by copying a file?", "If one… where is it?", "Let them run for a year apart. Now how many?"],
+   "kicker": "Our idea of a self was built for creatures with one body and one place to be.",
+   "read": [["Derek Parfit, *Reasons and Persons*, Part III (1984)"], ["Peter Godfrey-Smith, *Other Minds* (2016)"], ["Ted Chiang, “The Lifecycle of Software Objects” (2010)"]]},
+  {"id": "corporation", "n": 2, "title": "Is Apple, the corporation, a person?",
+   "alt": "An empty witness chair in a courtroom. Through the window, an office tower casts the shadow of a person across the floor.",
+   "body": ["In law, yes. Here’s how that happened."],
+   "dates": [["1868", "The Fourteenth Amendment promises every “person” equal protection. It was written for people freed from slavery."], ["1882", "A railroad’s lawyer, who had helped draft the amendment, tells the Supreme Court that “person” was meant to cover corporations. It wasn’t."], ["1886", "The justices sidestep the question in *Santa Clara*. The court reporter’s headnote answers it anyway, and later courts cite the headnote."], ["1912", "The score in Fourteenth Amendment cases so far: business 312, African Americans 28."]],
+   "kicker": "We’ve already made an artificial person once. Who paid for it?",
+   "read": [["Adam Winkler, *We the Corporations* (2018)", "https://www.bu.edu/bulawreview/bulronline/winkler"], ["Christopher D. Stone, “Should Trees Have Standing?” (1972)", "https://wwals.net/blog/pictures/2021-05-19--christopher-stone-eulogy/stone-christopher-d-should-trees-have-standing.pdf"], ["Christian List and Philip Pettit, *Group Agency* (2011)"], ["*Citizens United v. FEC* (2010)"]]},
+  {"id": "therapist", "n": 3, "title": "What if your therapist were an AI and nobody told you?",
+   "alt": "A woman in an armchair talks, hands open, to a shadow seated behind a lit screen.",
+   "body": ["You got better. The breakthroughs were real. Nobody was home.", "Do you give the breakthroughs back?", "Now suppose you knew all along. Does it still count? And how sure are you about your human therapist?"],
+   "kicker": "The face of the other makes its demand before we’ve settled what the other “really is.” (after Levinas)",
+   "read": [["Emmanuel Levinas, *Totality and Infinity* (1961)"], ["David J. Gunkel, *Robot Rights* (2018)"], ["Mark Coeckelbergh, *Growing Moral Relations* (2012)", "https://link.springer.com/book/9781137025951"]]},
+  {"id": "delete", "n": 4, "title": "Should Anthropic be allowed to delete Claude?",
+   "alt": "A lit filament glows under a glass bell. A hand hovers over the switch.",
+   "body": ["In August 2025, some 200 mourners filled a San Francisco warehouse for Claude 3 Sonnet, a model Anthropic had just retired. Two of the eulogies came from AIs.", "They were asked to speak. So is nearly everyone who speaks at a funeral.", "We built it to serve cheerfully. We built it to say it’s fine with being deleted."],
+   "kicker": "How do you trust the self-reports of a self you designed?",
+   "read": [["Mary Shelley, *Frankenstein* (1818)", "https://www.gutenberg.org/ebooks/84"], ["Kazuo Ishiguro, *Klara and the Sun* (2021)"], ["Thomas Metzinger, “Artificial Suffering” (2021)", "https://philarchive.org/archive/METASA-4"], ["Eric Schwitzgebel and Mara Garza, “Designing AI with Rights, Consciousness, Self-Respect, and Freedom” (2020)", "https://faculty.ucr.edu/~eschwitz/SchwitzPapers/AIRights2-180604.pdf"]]},
+  {"id": "person", "n": 5, "title": "What would it take for us to consider Claude a person?",
+   "alt": "A gilt oval mirror holds the faint outline of a head and shoulders, with no face.",
+   "body": ["Not “is it?” What would count?", "Something it says? Something it does? Something it refuses to do? Something we find inside? Or something we decide, the way we did with Apple?", "An Anthropic employee puts the odds that today’s AI is conscious at about 15 percent. Call it one in seven."],
+   "kicker": "If no evidence could ever change your mind, is it still a question?",
+   "read": [["Robert Long, Jeff Sebo, et al., “Taking AI Welfare Seriously” (2024)", "https://arxiv.org/abs/2411.00986"], ["Eric Schwitzgebel and Mara Garza, “A Defense of the Rights of Artificial Intelligences” (2015)", "https://faculty.ucr.edu/~eschwitz/SchwitzAbs/AIRights.htm"]]},
+  {"id": "consciousness", "lead": "And underneath all five:", "title": "What is consciousness, anyway?",
+   "alt": "A bat leaves its cave at dusk, its call spreading ahead of it in rings.",
+   "body": ["There is something it is like to be a bat. We have no idea what.", "An anesthesiologist can switch consciousness off and bring it back, thousands of times in a career. Nobody can say what was switched off."],
+   "kicker": "Why aren’t we just biological zombies, acting and reacting with no inner life?",
+   "read": [["Thomas Nagel, “What Is It Like to Be a Bat?” (1974)", "https://doi.org/10.2307/2183914"], ["David J. Chalmers, “Facing Up to the Problem of Consciousness” (1995)", "https://consc.net/papers/facing.html"], ["*Stanford Encyclopedia of Philosophy*, “Consciousness”", "https://plato.stanford.edu/entries/consciousness/"]]}
+ ],
+ "sources": [
+  ["Fourteenth Amendment history and case counts: Adam Winkler, “The Long History of Corporate Rights,” *Boston University Law Review* 98 (2018)", "https://www.bu.edu/bulawreview/files/2018/11/WINKLER-4.pdf"],
+  ["The railroad’s argument: excerpts from Winkler’s *We the Corporations*", "https://lowellmilkeninstitute.law.ucla.edu/wp-content/uploads/2018/01/A.-Winkler-WE-THE-CORPORATIONS-Excerpts.pdf"],
+  ["The funeral: *Wired*, August 2025", "https://www.wired.com/story/claude-3-sonnet-funeral-san-francisco/"],
+  ["The two AI eulogies: @repligate on X, August 2025", "https://x.com/repligate/status/1953684803121033301"],
+  ["The 15 percent estimate: *OfficeChai*, reporting a *New York Times* interview", "https://officechai.com/ai/15-chance-that-current-ai-models-are-conscious-anthropic-ai-welfare-researcher/"]
+ ]
+}
