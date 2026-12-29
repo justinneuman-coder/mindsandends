@@ -246,5 +246,19 @@
         "free": true
       }
     ]
+  },
+  {
+    "q": 17,
+    "author": "Yonathan Arbel, Peter Salib, and Simon Goldstein",
+    "title": "How to Count AIs: Individuation and Liability for AI Agents",
+    "kind": "paper",
+    "pub": "arXiv 2603.10028, 2026",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.10028",
+        "free": true
+      }
+    ]
   }
 ]

@@ -33,7 +33,7 @@
     "url": "",
     "site": "",
     "what": "Short scenes in which an AI assistant has to decide what to do for someone. Each scene comes in several versions that differ by one fact. The result is a profile, never a single score.",
-    "shows": "Nothing general yet. Three models have been through one version of the first scene, once each. The results so far are examples, not measurements.",
+    "shows": "Nothing general yet. Three models have been through one or two versions of the first scene, once each. The results so far are examples, not measurements.",
     "run": "/run/scene-1/",
     "results": "/experiments/scene-1/"
   }
